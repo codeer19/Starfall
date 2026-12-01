@@ -1,0 +1,20 @@
+{
+  "name": "starfall",
+  "private": true,
+  "version": "1.0.0",
+  "description": "STARFALL — a sky full of stories. Shared universe of small happy moments.",
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:client": "npm run dev --workspace client",
+    "dev:server": "npm run dev --workspace server",
+    "build": "npm run build --workspace client",
+    "typecheck": "npm run typecheck --workspace client && npm run typecheck --workspace server",
+    "start": "npm run start --workspace server"
+  }
+}
